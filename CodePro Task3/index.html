@@ -1,0 +1,97 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Page Settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>User Profile Management System</title>
+
+    <!-- External CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Profile Form Card -->
+        <div class="form-card">
+
+            <!-- Heading Section -->
+            <h1>User Profile</h1>
+            <p class="subtitle">Manage your profile information</p>
+
+            <!-- User Profile Form -->
+            <form id="profileForm">
+
+                <!-- Full Name Field -->
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your full name"
+                    >
+                    <!-- Validation Error Message -->
+                    <small class="error"></small>
+                </div>
+
+                <!-- Email Field -->
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                    >
+                    <!-- Validation Error Message -->
+                    <small class="error"></small>
+                </div>
+
+                <!-- Phone Number Field -->
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your phone number"
+                    >
+                    <!-- Validation Error Message -->
+                    <small class="error"></small>
+                </div>
+
+                <!-- Bio Field -->
+                <div class="form-group">
+                    <label for="bio">Bio</label>
+                    <textarea
+                        id="bio"
+                        rows="5"
+                        placeholder="Tell us about yourself..."
+                    ></textarea>
+                    <!-- Validation Error Message -->
+                    <small class="error"></small>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn">
+                    Save Profile
+                </button>
+
+            </form>
+
+            <!-- Success Message (Displayed After Successful Submission) -->
+            <div id="successMessage" class="success-message">
+                ✅ Profile submitted successfully!
+            </div>
+
+        </div>
+    </div>
+
+    <!-- External JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
